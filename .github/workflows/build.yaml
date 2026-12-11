@@ -10,6 +10,7 @@ on:
   pull_request:
     branches:
       - main
+  workflow_dispatch:
 
 # JOSH fork: images are published to ghcr.io/josh-journal/inara only.
 permissions:
