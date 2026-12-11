@@ -30,3 +30,5 @@ metadata:
   europar_logo_path: 'joss/europar-logo.png'
   rsecon26_logo_path: 'joss/rsecon26-logo.png'
   logo_path: 'joss/logo.png'
+  # Show editor and reviewers in the sidebar.
+  editorial-info: true

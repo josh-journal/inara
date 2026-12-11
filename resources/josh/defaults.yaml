@@ -1,0 +1,39 @@
+csl: apa.csl
+
+metadata:
+  joss_resource_url: 'N/A'
+  journal:
+    abbrev-title: 'JOSH'
+    alias: 'josh'
+    url: 'https://josh-journal.online'
+    # No DOI prefix or ISSN has been assigned to JOSH yet.
+    doi: ''
+    title: 'Journal of Open Source Hardware'
+    publisher-name: 'Journal of Open Source Hardware (independent initiative)'
+    issn: ''
+    eissn: ''
+
+  link-citations: true
+
+  copyright:
+    statement: >-
+      Authors of papers retain copyright and release the work under a
+      Creative Commons Attribution 4.0 International License (CC BY 4.0)
+    holder: The article authors
+    year: 2026
+    type: open-access
+    link: https://creativecommons.org/licenses/by/4.0/
+    text: >-
+      Authors of papers retain copyright and release the work under a
+      Creative Commons Attribution 4.0 International License (CC BY 4.0)
+
+  logo_path: 'josh/logo.png'
+
+  # Sidebar: the reviewed artifact is hardware, and editor and reviewers
+  # are listed as in JOSS.
+  artifact-label: 'Hardware'
+  editorial-info: true
+  # Shown in the sidebar while JOSH runs its pilot.
+  sidebar-note: >-
+    JOSH pilot review. Not a published article: JOSH is a journal in
+    formation and does not yet assign article DOIs.

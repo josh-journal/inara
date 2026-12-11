@@ -300,13 +300,19 @@ $endif$
   %\hrule
   \sffamily\small
 
+$if(sidebar-note)$
+  {\bfseries\color{red} $sidebar-note$}
+
+  \vspace{2mm}
+$else$
   {\bfseries DOI:} \href{https://doi.org/$article.doi$}{\color{linky}{$article.doi$}}
 
   \vspace{2mm}
+$endif$
   $if(retraction)$
   $-- Retraction notices don't show Software info
   $else$
-  {\bfseries Software}
+  {\bfseries $if(artifact-label)$$artifact-label$$else$Software$endif$}
   \begin{itemize}
     \setlength\itemsep{0em}
     \item \href{$software_review_url$}{\color{linky}{Review}} \ExternalLink
@@ -317,7 +323,7 @@ $endif$
   \vspace{2mm}
   $endif$
 
-$if(joss)$
+$if(editorial-info)$
   $if(retraction)$
   $-- Retraction notices don't show Editor/Reviewers info
   $else$

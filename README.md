@@ -1,3 +1,11 @@
+> **JOSH fork.** This is the [Journal of Open Source Hardware](https://josh-journal.online)
+> fork of [openjournals/inara](https://github.com/openjournals/inara). It adds a
+> `josh` journal profile (`resources/josh/`), makes the sidebar artifact label
+> and editor/reviewer block configurable (`artifact-label`, `editorial-info`,
+> `sidebar-note` metadata; JOSS output is unchanged), and publishes the image to
+> `ghcr.io/josh-journal/inara`. Use `JOURNAL=josh`. JOSH is an independent
+> initiative, not affiliated with Open Journals.
+
 # inara
 
 Tools to create Open Journals publishing artifacts.
